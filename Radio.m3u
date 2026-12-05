@@ -18,8 +18,6 @@ http://media.kythuatvov.vn:1936/live/VOV4_HCM.sdp/chunklist.m3u8
 http://media.kythuatvov.vn:1936/live/VOV4_CT.sdp/chunklist.m3u8
 #EXTINF:-1 tvg-id="vov5" group-title="📻 🇻🇳 | VOV" radio=true tvg-logo="https://i.imgur.com/xEpYV75.png",VOV5
 http://media.kythuatvov.vn:1936/live/VOV5.sdp/chunklist.m3u8
-#EXTINF:-1 tvg-id="vov2" group-title="📻 🇻🇳 | VOV" radio=true tvg-logo="https://i.imgur.com/uedvJFN.png",VOV6
-https://str.vov.gov.vn/vovlive/vov2.sdp_aac/playlist.m3u8
 #EXTINF:-1 tvg-id="vov247" group-title="📻 🇻🇳 | VOV" radio=true tvg-logo="https://i.imgur.com/7QtCtPd.png",VOV English 24/7
 https://audio-lss.vov.vn/live/vov24_7.m3u8
 #EXTINF:-1 tvg-id="vovgthn" group-title="📻 🇻🇳 | VOV" radio=true tvg-logo="https://i.imgur.com/tEGLSnc.png",VOV Giao thông Hà Nội
@@ -30,7 +28,7 @@ https://play.vovgiaothong.vn/live/gthcm3/playlist.m3u8
 https://play.vovgiaothong.vn/live/mekong3/playlist.m3u8
 #EXTINF:-1 tvg-id="vovgtduyenhai" group-title="📻 🇻🇳 | VOV" radio=true tvg-logo="https://i.imgur.com/1S4zCVA.png",VOV Giao thông Duyên Hải
 https://play.vovgiaothong.vn/live/duyenhai2/playlist.m3u8
-#EXTINF:-1 tvg-id="vovsonata" group-title="📻 🇻🇳 | VOV" radio=true tvg-logo="https://i.imgur.com/Yoyk161.png",VOV Sonata FM89 (Thử nghiệm)
+#EXTINF:-1 tvg-id="vovsonata" group-title="📻 🇻🇳 | VOV" radio=true tvg-logo="https://i.imgur.com/Yoyk161.png",VOV Sonata – FM89
 https://audio-lss.vov.vn/live/sonata.m3u8
 #-------------------📻 🇻🇳 | VOH-------------------#
 #EXTINF:-1 tvg-id="voh610" group-title="📻 🇻🇳 | VOH" radio=true tvg-logo="https://i.imgur.com/jWyncBf.png",VOH AM 610KHz
