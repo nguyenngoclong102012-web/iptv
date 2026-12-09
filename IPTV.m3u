@@ -445,7 +445,7 @@ https://freem3u.xyz/api/live/play.m3u8?vid=31
 https://freem3u.xyz/api/live/play.m3u8?vid=33
 #EXTINF:-1 tvg-id="hanoi2" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/r8ri4dS.png",HanoiTV2 | Báo và Phát thanh – Truyền hình Hà Nội
 https://freem3u.xyz/api/live/play.m3u8?vid=34
-#EXTINF:-1 tvg-id="hue" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/t9YVka2.png",HueTV | Báo và Phát thanh – Truyền hình TP. Huế
+#EXTINF:-1 tvg-id="hue" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/t9YVka2.png",HueTV | Báo và Phát thanh – Truyền hình Huế
 https://live.huetv.com.vn/TRT-Online/chunklist.m3u8
 #EXTINF:-1 tvg-id="hungyen" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/JAglyuT.png",HYTV | Báo và Phát thanh – Truyền hình Hưng Yên
 https://freem3u.xyz/api/live/play.m3u8?vid=64
