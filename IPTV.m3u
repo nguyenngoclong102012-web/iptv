@@ -517,7 +517,11 @@ https://live.mediatech.vn/live/2858e0e3ef3174443ae90f26ba4a8f0643f/chunklist.m3u
 #KODIPROP:inputstream.adaptive.license_key=09ddfe3d63863cafaeb79d0546b098ab:3de0f38dcf014827dfd5bec38743c6a2
 https://livemsk.vtvprime.vn/live_dzones/hbo.smil/manifest.mpd
 #EXTINF:-1 tvg-id="afnhd" group-title="🌏 | Quốc Tế" tvg-logo="https://i.imgur.com/f75LeMa.png",Asian Food Network
-https://freem3u.xyz/api/live/play.m3u8?vid=215
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a362f6885b1041f2b2e8282782e19e16:9e7f26762856474396e11bd3cfe4a778
+https://livebytatm.vtvprime.vn/live/data8/AFC/Live_DASHDRM/AFC.mpd
 #EXTINF:-1 tvg-id="cinemaxhd" group-title="🌏 | Quốc Tế" tvg-logo="https://i.imgur.com/v33OYIe.png",Cinemax
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -573,7 +577,11 @@ https://livemsk.vtvprime.vn/live_dzones/cbb.smil/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_key=c7ba46086dda345a929e29bf155e459c:d374b8f39904bf572689ea347ae86591
 https://livemsk.vtvprime.vn/live_dzones/bbcworldnews.smil/manifest.mpd
 #EXTINF:-1 tvg-id="arirang" group-title="🌏 | Quốc Tế" tvg-logo="https://i.imgur.com/4F9sO6R.png",Arirang
-https://freem3u.xyz/api/live/play.m3u8?vid=111
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a362f6885b1041f2b2e8282782e19e16:9e7f26762856474396e11bd3cfe4a778
+https://livebytatm.vtvprime.vn/live/data8/ARIRANG/Live_DASHDRM/ARIRANG.mpd
 #EXTINF:-1 tvg-id="bloomberg" group-title="🌏 | Quốc Tế" tvg-logo="https://i.imgur.com/FbOtIzd.png",Bloomberg
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -581,7 +589,11 @@ https://freem3u.xyz/api/live/play.m3u8?vid=111
 #KODIPROP:inputstream.adaptive.license_key=1071393f8fc237f3a9a28028142110f7:7a0f8c3c72e0ffff811d534c929c57c2
 https://livemsk.vtvprime.vn/live_dzones/bloomberg.smil/manifest.mpd
 #EXTINF:-1 tvg-id="cnbc" group-title="🌏 | Quốc Tế" tvg-logo="https://i.imgur.com/uCpP3mO.png",CNBC Asia
-https://freem3u.xyz/api/live/play.m3u8?vid=9855
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a362f6885b1041f2b2e8282782e19e16:9e7f26762856474396e11bd3cfe4a778
+https://livebytatm.vtvprime.vn/live/data8/CNBC/Live_DASHDRM/CNBC.mpd
 #EXTINF:-1 tvg-id="cnn" group-title="🌏 | Quốc Tế" tvg-logo="https://i.imgur.com/MOmvHRQ.png",CNN International
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -589,21 +601,49 @@ https://freem3u.xyz/api/live/play.m3u8?vid=9855
 #KODIPROP:inputstream.adaptive.license_key=714cc8ed05a03abb9ac61bd4bbd1d8a0:1acf58ff8d4cd87c2d3c12d22248efb1
 https://livemsk.vtvprime.vn/live_dzones/cnn.smil/manifest.mpd
 #EXTINF:-1 tvg-id="cna" group-title="🌏 | Quốc Tế" tvg-logo="https://i.imgur.com/F8woyb7.png",CNA
-https://freem3u.xyz/api/live/play.m3u8?vid=112
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a362f6885b1041f2b2e8282782e19e16:9e7f26762856474396e11bd3cfe4a778
+https://livebytatm.vtvprime.vn/live/data8/CAN/Live_DASHDRM/CAN.mpd
 #EXTINF:-1 tvg-id="tv5monde" group-title="🌏 | Quốc Tế" tvg-logo="https://i.imgur.com/8hk3Uy1.png",TV5Monde Asie
-https://freem3u.xyz/api/live/play.m3u8?vid=9852
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a362f6885b1041f2b2e8282782e19e16:9e7f26762856474396e11bd3cfe4a778
+https://livebytsct.vtvprime.vn/mean/5V5/manifest.mpd
 #EXTINF:-1 tvg-id="dw" group-title="🌏 | Quốc Tế" tvg-logo="https://i.imgur.com/vLTgPxs.png",DW
-https://freem3u.xyz/api/live/play.m3u8?vid=109
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a362f6885b1041f2b2e8282782e19e16:9e7f26762856474396e11bd3cfe4a778
+https://livebytatm.vtvprime.vn/live/data8/DW/Live_DASHDRM/DW.mpd
 #EXTINF:-1 tvg-id="davinci" group-title="🌏 | Quốc Tế" tvg-logo="https://i.imgur.com/5ce2AXF.png",Da Vinci
-https://freem3u.xyz/api/live/play.m3u8?vid=214
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a362f6885b1041f2b2e8282782e19e16:9e7f26762856474396e11bd3cfe4a778
+https://livebytsct.vtvprime.vn/mean/DAVINCY/manifest.mpd
 #EXTINF:-1 tvg-id="france24eng" group-title="🌏 | Quốc Tế" tvg-logo="https://i.imgur.com/9COVQ2G.png",France 24 English
-https://freem3u.xyz/api/live/play.m3u8?vid=96
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a362f6885b1041f2b2e8282782e19e16:9e7f26762856474396e11bd3cfe4a778
+https://livebytsct.vtvprime.vn/mean/FRANCE24/manifest.mpd
 #EXTINF:-1 tvg-id="" group-title="🌏 | Quốc Tế" tvg-logo="https://i.imgur.com/u8N6uoj.png",France 24 Français
 https://freem3u.xyz/api/live/play.m3u8?vid=10007
 #EXTINF:-1 tvg-id="kbsworld" group-title="🌏 | Quốc Tế" tvg-logo="https://i.imgur.com/UfseNhE.png",KBS World
-https://freem3u.xyz/api/live/play.m3u8?vid=213
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a362f6885b1041f2b2e8282782e19e16:9e7f26762856474396e11bd3cfe4a778
+https://livebytsct.vtvprime.vn/mean/KBS/manifest.mpd
 #EXTINF:-1 tvg-id="nhkworld" group-title="🌏 | Quốc Tế" tvg-logo="https://i.imgur.com/SfM6WM7.png",NHK World-Japan
-https://freem3u.xyz/api/live/play.m3u8?vid=106
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a362f6885b1041f2b2e8282782e19e16:9e7f26762856474396e11bd3cfe4a778
+https://livebytsct.vtvprime.vn/mean/NHKWORLD/manifest.mpd
 #EXTINF:-1 tvg-id="animalhd" group-title="🌏 | Quốc Tế" tvg-logo="https://i.imgur.com/KOEl5pp.png",Animal Planet
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -629,9 +669,17 @@ https://livemsk.vtvprime.vn/live_dzones/dscasia.smil/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_key=9d29f87efdec3c9fab368f724a62ad0e:6f1c09c035eab36323d60d1454db3d20
 https://livemsk.vtvprime.vn/live_dzones/axn.smil/manifest.mpd
 #EXTINF:-1 tvg-id="outdoorhd" group-title="🌏 | Quốc Tế" tvg-logo="https://i.imgur.com/UhQQPhY.png",Outdoor Channel
-https://freem3u.xyz/api/live/play.m3u8?vid=216
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a7c942778e874d43be92b8d0a0cd11b4:6d54358306571658ffdb952c6560688b
+https://livebytsct.vtvprime.vn/mean/OUTDOORCHANNEL/manifest.mpd
 #EXTINF:-1 tvg-id="historyhd" group-title="🌏 | Quốc Tế" tvg-logo="https://i.imgur.com/OLeFULn.png",History
-https://freem3u.xyz/api/live/play.m3u8?vid=9856
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a362f6885b1041f2b2e8282782e19e16:9e7f26762856474396e11bd3cfe4a778
+https://livebytatm.vtvprime.vn/live/data8/HISTORY/Live_DASHDRM/HISTORY.mpd
 #EXTINF:-1 tvg-id="dmax" group-title="🌏 | Quốc Tế" tvg-logo="https://i.imgur.com/THAWoQf.png",DMAX
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -651,7 +699,11 @@ https://livemsk.vtvprime.vn/live_dzones/aplus.smil/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_key=c1d9f25701023508bfa6737e3a8c7001:30c3613e9b06e0f7cc201014f31bf5d8
 https://livemsk.vtvprime.vn/live_dzones/ftv.smil/manifest.mpd
 #EXTINF:-1 tvg-id="kix" group-title="🌏 | Quốc Tế" tvg-logo="https://i.imgur.com/OGTLEJB.png",KIX
-https://freem3u.xyz/api/live/play.m3u8?vid=9901
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a362f6885b1041f2b2e8282782e19e16:9e7f26762856474396e11bd3cfe4a778
+https://livebytatm.vtvprime.vn/live/data8/KIX/Live_DASHDRM/KIX.mpd
 #EXTINF:-1 tvg-id="tlchd" group-title="🌏 | Quốc Tế" tvg-logo="https://i.imgur.com/uIWBfu3.png",TLC
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -665,4 +717,8 @@ https://livemsk.vtvprime.vn/live_dzones/tlc.smil/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_key=086d09a40bff3a00aa6dd4dbaf9c13b2:34f1908cfe2e05ee060046d40f14aec9
 https://livemsk.vtvprime.vn/live_dzones/wtv.smil/manifest.mpd
 #EXTINF:-1 tvg-id="hgtv" group-title="🌏 | Quốc Tế" tvg-logo="https://i.imgur.com/Ng9X9aG.png",HGTV
-https://freem3u.xyz/api/live/play.m3u8?vid=99
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a362f6885b1041f2b2e8282782e19e16:9e7f26762856474396e11bd3cfe4a778
+https://livebytatm.vtvprime.vn/live/data8/HGTV/Live_DASHDRM/HGTV.mpd
