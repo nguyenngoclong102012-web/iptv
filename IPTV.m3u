@@ -28,7 +28,7 @@ https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv9__vtv720p-h264/index.m
 https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv10__vtv720p-h264/index.m3u8
 #-------------------🇻🇳 | Thiết yếu-------------------#
 #EXTINF:-1 tvg-id="antvhd" group-title="🇻🇳 | Thiết yếu" tvg-logo="https://i.imgur.com/eGkFbAh.png",ANTV | Truyền hình Công an Nhân dân
-https://freem3u.xyz/api/live/play.m3u8?vid=20
+https://livevlisctcdnw.seenow.vn/Live_DASHDRM1/ANNINHTV/manifest.mpd
 #EXTINF:-1 tvg-id="qpvnhd" group-title="🇻🇳 | Thiết yếu" tvg-logo="https://i.imgur.com/UIGZw0y.png",QPVN | Truyền hình Quốc phòng Việt Nam
 https://qpvn.vn/live/qpvn/master.m3u8
 #-------------------🔴 | TV360 - Sự kiện trực tiếp-------------------#
@@ -212,9 +212,17 @@ https://livevliatmcdw.seenow.vn/live/data8/SKSS5/Live_DASHDRM/SKSS5.mpd
 https://livevliatmcdw.seenow.vn/live/data8/SKSS6/Live_DASHDRM/SKSS6.mpd
 #-------------------🇻🇳 | VTVcab-------------------#
 #EXTINF:-1 tvg-id="onviegiaitri" group-title="🇻🇳 | VTVcab" tvg-logo="https://i.imgur.com/G5DxtfW.png",VTVcab 1 | ON Vie Giải Trí
-https://freem3u.xyz/api/live/play.m3u8?vid=180
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3e1c6077ab034d3b9f02d0ae43825eec:c40b6a2c7b94cbd4958b1d93d9b23aed
+https://livesct.vtvprime.vn/Live_DASHDRM1/GIAITRI_TV_HD/manifest.mpd
 #EXTINF:-1 tvg-id="onphimviet" group-title="🇻🇳 | VTVcab" tvg-logo="https://i.imgur.com/DJvUMwy.png",VTVcab 2 | ON Phim Việt
-https://freem3u.xyz/api/live/play.m3u8?vid=175
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7417db88928243fda4e03596bbd19a27:eebb689de1191ae1b207d32f0d5ca9fe
+https://livesct.vtvprime.vn/Live_DASHDRM1/PHIM_VIET/manifest.mpd
 #EXTINF:-1 tvg-id="onsports" group-title="🇻🇳 | VTVcab" tvg-logo="https://i.imgur.com/BKTqyDl.png",VTVcab 3 | ON Sports
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -222,9 +230,17 @@ https://freem3u.xyz/api/live/play.m3u8?vid=175
 #KODIPROP:inputstream.adaptive.license_key=f3d73b3a9b89462ebf7911004ea3b3b9:2e547a81ff90aa02648cb9e3f79e7339
 https://livesctvng.vtvprime.vn/Live_DASHDRM1/THETHAO_HD/manifest.mpd
 #EXTINF:-1 tvg-id="onmovies" group-title="🇻🇳 | VTVcab" tvg-logo="https://i.imgur.com/iLF30bT.png",VTVcab 4 | ON Movies – YouTV
-https://freem3u.xyz/api/live/play.m3u8?vid=181
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2f571f6db60340e8a3cc3a5395d21611:553752778fe0d3ea79d434bf5f867f26
+https://livesct.vtvprime.vn/Live_DASHDRM1/VAN_HOA/manifest.mpd
 #EXTINF:-1 tvg-id="onechannel" group-title="🇻🇳 | VTVcab" tvg-logo="https://i.imgur.com/wgFsvAW.png",VTVcab 5 | ON E Channel
-https://freem3u.xyz/api/live/play.m3u8?vid=182
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=04c8d53c9d4f48a78efdfd74888ffc38:8dfc9ea0293e3b94e5f44b8d9f2fac9f
+https://livesct.vtvprime.vn/Live_DASHDRM1/E_CHANNEL/manifest.mpd
 #EXTINF:-1 tvg-id="onsportsplus" group-title="🇻🇳 | VTVcab" tvg-logo="https://i.imgur.com/wBsjh8B.png",VTVcab 6 | ON Sports+
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -232,19 +248,19 @@ https://freem3u.xyz/api/live/play.m3u8?vid=182
 #KODIPROP:inputstream.adaptive.license_key=f3d73b3a9b89462ebf7911004ea3b3b9:2e547a81ff90aa02648cb9e3f79e7339
 https://livesctvng.vtvprime.vn/Live_DASHDRM1/HAY_TV/manifest.mpd
 #EXTINF:-1 tvg-id="ono2tv" group-title="🇻🇳 | VTVcab" tvg-logo="https://i.imgur.com/j9w1PFm.png",VTVcab 7 | ON O2TV
-https://freem3u.xyz/api/live/play.m3u8?vid=136
+
 #EXTINF:-1 tvg-id="onbibi" group-title="🇻🇳 | VTVcab" tvg-logo="https://i.imgur.com/mZXcvjg.png",VTVcab 8 | ON BiBi
-https://freem3u.xyz/api/live/play.m3u8?vid=178
+
 #EXTINF:-1 tvg-id="oninfotv" group-title="🇻🇳 | VTVcab" tvg-logo="https://i.imgur.com/liuTCt4.png",VTVcab 9 | ON Info TV
-https://freem3u.xyz/api/live/play.m3u8?vid=189
+
 #EXTINF:-1 tvg-id="oncine" group-title="🇻🇳 | VTVcab" tvg-logo="https://i.imgur.com/mifPPyj.png",VTVcab 10 | ON Cine
-https://freem3u.xyz/api/live/play.m3u8?vid=176
+
 #EXTINF:-1 tvg-id="onstyle" group-title="🇻🇳 | VTVcab" tvg-logo="https://i.imgur.com/nTq6VDa.png",VTVcab 12 | ON Style TV
-https://freem3u.xyz/api/live/play.m3u8?vid=184
+
 #EXTINF:-1 tvg-id="" group-title="🇻🇳 | VTVcab" tvg-logo="https://i.imgur.com/42CtTpL.png",VTVcab 13 | ON Home Shopping
 https://livesct.vtvprime.vn/mean/VTVCAB13/index.m3u8
 #EXTINF:-1 tvg-id="onmusic" group-title="🇻🇳 | VTVcab" tvg-logo="https://i.imgur.com/S6OytJM.png",VTVcab 15 | ON Music
-https://freem3u.xyz/api/live/play.m3u8?vid=185
+
 #EXTINF:-1 tvg-id="onfootball" group-title="🇻🇳 | VTVcab" tvg-logo="https://i.imgur.com/CyAiLr5.png",VTVcab 16 | ON Football
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -252,7 +268,7 @@ https://freem3u.xyz/api/live/play.m3u8?vid=185
 #KODIPROP:inputstream.adaptive.license_key=f3d73b3a9b89462ebf7911004ea3b3b9:2e547a81ff90aa02648cb9e3f79e7339
 https://livesctvng.vtvprime.vn/Live_DASHDRM1/BONGDA_HD/manifest.mpd
 #EXTINF:-1 tvg-id="ontrending" group-title="🇻🇳 | VTVcab" tvg-logo="https://i.imgur.com/DZPqohI.png",VTVcab 17 | ON Trending TV
-https://freem3u.xyz/api/live/play.m3u8?vid=186
+
 #EXTINF:-1 tvg-id="onsportsnews" group-title="🇻🇳 | VTVcab" tvg-logo="https://i.imgur.com/TrvaSm5.png",VTVcab 18 | ON Sports News
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -260,45 +276,45 @@ https://freem3u.xyz/api/live/play.m3u8?vid=186
 #KODIPROP:inputstream.adaptive.license_key=f3d73b3a9b89462ebf7911004ea3b3b9:2e547a81ff90aa02648cb9e3f79e7339
 https://livesctvng.vtvprime.vn/Live_DASHDRM1/THETHAO_TINTUC_HD/manifest.mpd
 #EXTINF:-1 tvg-id="onviedramas" group-title="🇻🇳 | VTVcab" tvg-logo="https://i.imgur.com/2qplAI5.png",VTVcab 19 | ON Vie DRAMAS
-https://freem3u.xyz/api/live/play.m3u8?vid=177
+
 #EXTINF:-1 tvg-id="onvfamily" group-title="🇻🇳 | VTVcab" tvg-logo="https://i.imgur.com/F57wJiZ.png",VTVcab 20 | ON VFamily
-https://freem3u.xyz/api/live/play.m3u8?vid=187
+
 #EXTINF:-1 tvg-id="onkids" group-title="🇻🇳 | VTVcab" tvg-logo="https://i.imgur.com/AydTCRb.png",VTVcab 21 | ON KIDS
-https://freem3u.xyz/api/live/play.m3u8?vid=179
+
 #EXTINF:-1 tvg-id="onlife" group-title="🇻🇳 | VTVcab" tvg-logo="https://i.imgur.com/Nr6B0jS.png",VTVcab 22 | ON Life
-https://freem3u.xyz/api/live/play.m3u8?vid=188
+
 #EXTINF:-1 tvg-id="ongolf" group-title="🇻🇳 | VTVcab" tvg-logo="https://i.imgur.com/3q7XEF4.png",VTVcab 23 | ON Golf 
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f3d73b3a9b89462ebf7911004ea3b3b9:2e547a81ff90aa02648cb9e3f79e7339
 https://livesctvng.vtvprime.vn/Live_DASHDRM1/THETHAO_GOLF_HD/manifest.mpd
-#-------------------🇻🇳 | VTVcab - InTheBOX.TV (Ngừng phát sóng từ 1/1/2027)-------------------#
-#EXTINF:-1 tvg-id="boxmovie1" group-title="🇻🇳 | VTVcab - InTheBOX.TV (Ngừng phát sóng từ 1/1/2027)" tvg-logo="https://i.imgur.com/rRo1iyk.png",Box Movie 1
+#-------------------🇻🇳 | VTVcab - InTheBOX.TV (Ngừng phát sóng từ ngày 1/1/2027)-------------------#
+#EXTINF:-1 tvg-id="boxmovie1" group-title="🇻🇳 | VTVcab - InTheBOX.TV (Ngừng phát sóng từ ngày 1/1/2027)" tvg-logo="https://i.imgur.com/rRo1iyk.png",Box Movie 1
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=a7c942778e874d43be92b8d0a0cd11b4:6d54358306571658ffdb952c6560688b
 https://livevlisctcdnw.seenow.vn/Live_DASHDRM1/BM1/manifest.mpd
-#EXTINF:-1 tvg-id="hollywoodclassics" group-title="🇻🇳 | VTVcab - InTheBOX.TV (Ngừng phát sóng từ 1/1/2027)" tvg-logo="https://i.imgur.com/4jl004r.png",Hollywood Classics
+#EXTINF:-1 tvg-id="hollywoodclassics" group-title="🇻🇳 | VTVcab - InTheBOX.TV (Ngừng phát sóng từ ngày 1/1/2027)" tvg-logo="https://i.imgur.com/4jl004r.png",Hollywood Classics
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=a7c942778e874d43be92b8d0a0cd11b4:6d54358306571658ffdb952c6560688b
 https://livevlisctcdnw.seenow.vn/Live_DASHDRM1/HC/manifest.mpd
-#EXTINF:-1 tvg-id="boxhits" group-title="🇻🇳 | VTVcab - InTheBOX.TV (Ngừng phát sóng từ 1/1/2027)" tvg-logo="https://i.imgur.com/GGtbMWw.png",Box Hits
+#EXTINF:-1 tvg-id="boxhits" group-title="🇻🇳 | VTVcab - InTheBOX.TV (Ngừng phát sóng từ ngày 1/1/2027)" tvg-logo="https://i.imgur.com/GGtbMWw.png",Box Hits
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=a7c942778e874d43be92b8d0a0cd11b4:6d54358306571658ffdb952c6560688b
 https://livevlisctcdnw.seenow.vn/mean/BOXHIT/manifest.mpd
-#EXTINF:-1 tvg-id="musicbox" group-title="🇻🇳 | VTVcab - InTheBOX.TV (Ngừng phát sóng từ 1/1/2027)" tvg-logo="https://i.imgur.com/CQpacfQ.png",Music Box
+#EXTINF:-1 tvg-id="musicbox" group-title="🇻🇳 | VTVcab - InTheBOX.TV (Ngừng phát sóng từ ngày 1/1/2027)" tvg-logo="https://i.imgur.com/CQpacfQ.png",Music Box
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2942ed303e0d40c9b99c94c587bbf509:96cda24109734fb7920d799d58d1a9ae
 https://livevlisctcdnw.seenow.vn/livesnv2/MUSICBOX/manifest.mpd
-#EXTINF:-1 tvg-id="woman" group-title="🇻🇳 | VTVcab - InTheBOX.TV (Ngừng phát sóng từ 1/1/2027)" tvg-logo="https://i.imgur.com/KUF9Pgr.png",Woman
+#EXTINF:-1 tvg-id="woman" group-title="🇻🇳 | VTVcab - InTheBOX.TV (Ngừng phát sóng từ ngày 1/1/2027)" tvg-logo="https://i.imgur.com/KUF9Pgr.png",Woman
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -313,7 +329,7 @@ http://antm.dynu.net:14285/rtp/232.84.2.142:10672
 #EXTINF:-1 tvg-id="sctv1hd" group-title="🇻🇳 | SCTV" tvg-logo="https://i.imgur.com/e5bB5au.png",SCTV1 
 https://tv.vietanhtv.top/sctv/tv.php?id=sctv1-hd-7f2aafec
 #EXTINF:-1 tvg-id="sctv2hd" group-title="🇻🇳 | SCTV" tvg-logo="https://i.imgur.com/gSmvktp.png",SCTV2 | TodayTV
-https://freem3u.xyz/api/live/play.m3u8?vid=201
+
 #EXTINF:-1 tvg-id="sctv3hd" group-title="🇻🇳 | SCTV" tvg-logo="https://i.imgur.com/eh3ihjb.png",SCTV3 | SeeTV
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv3/playlist_720p.m3u8
 #EXTINF:-1 tvg-id="sctv4hd" group-title="🇻🇳 | SCTV" tvg-logo="https://i.imgur.com/yj4HTAc.png",SCTV4
@@ -321,7 +337,7 @@ https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv4/playlist_720p.m3u8
 #EXTINF:-1 tvg-id="       " group-title="🇻🇳 | SCTV" tvg-logo="https://i.imgur.com/2bTj5OP.png",SCTV5 | SCJ TV Shopping
 https://tv.vietanhtv.top/sctv/tv.php?id=sctv5-a3cdb592
 #EXTINF:-1 tvg-id="sctv6hd" group-title="🇻🇳 | SCTV" tvg-logo="https://i.imgur.com/P0YHX5o.png",SCTV6
-https://freem3u.xyz/api/live/play.m3u8?vid=232
+
 #EXTINF:-1 tvg-id="sctv7hd" group-title="🇻🇳 | SCTV" tvg-logo="https://i.imgur.com/9cNqDtI.png",SCTV7
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv7/playlist_720p.m3u8
 #EXTINF:-1 tvg-id="sctv8hd" group-title="🇻🇳 | SCTV" tvg-logo="https://i.imgur.com/epwIc56.png",SCTV8 | VITV
@@ -370,109 +386,109 @@ https://liveatmvng.vtvprime.vn/live/data8/SCTV22/Live_DASHDRM/SCTV22.mpd
 https://tv.vietanhtv.top/sctv/tv.php?id=sctv-phim-tong-hop-e6d2df88
 #-------------------"🇻🇳 | HTV"-------------------#
 #EXTINF:-1 tvg-id="htv1" group-title="🇻🇳 | HTV" tvg-logo="https://i.imgur.com/eJL1jCs.png",HTV1
-https://freem3u.xyz/api/live/play.m3u8?vid=190
+
 #EXTINF:-1 tvg-id="htv2hd" group-title="🇻🇳 | HTV" tvg-logo="https://i.imgur.com/O6GTYRf.png",HTV2 | Vie Channel
-https://freem3u.xyz/api/live/play.m3u8?vid=191
+
 #EXTINF:-1 tvg-id="htv3" group-title="🇻🇳 | HTV" tvg-logo="https://i.imgur.com/N9Zwu7H.png",HTV3
-https://freem3u.xyz/api/live/play.m3u8?vid=192
+
 #EXTINF:-1 tvg-id="htv4" group-title="🇻🇳 | HTV" tvg-logo="https://i.imgur.com/Og3czmm.png",HTV4 
-https://freem3u.xyz/api/live/play.m3u8?vid=9
+
 #EXTINF:-1 tvg-id="htv5" group-title="🇻🇳 | HTV" tvg-logo="https://i.imgur.com/QHizagk.png",HTV5 | Bchannel
-https://freem3u.xyz/api/live/play.m3u8?vid=151
+
 #EXTINF:-1 tvg-id="htv7hd" group-title="🇻🇳 | HTV" tvg-logo="https://i.imgur.com/G3OVYJU.png",HTV7 
-https://freem3u.xyz/api/live/play.m3u8?vid=193
+
 #EXTINF:-1 tvg-id="htv9hd" group-title="🇻🇳 | HTV" tvg-logo="https://i.imgur.com/sHYE36W.png",HTV9 
-https://freem3u.xyz/api/live/play.m3u8?vid=194
+
 #EXTINF:0 tvg-id="htvthethaohd" group-title="🇻🇳 | HTV" tvg-logo="https://i.imgur.com/QpkBtM8.png",HTV Thể Thao 
-https://dethich.pw/htvthethao/index.m3u8
+
 #-------------------"🇻🇳 | HTVC"-------------------#
 #EXTINF:0 tvg-id="htvcdulichhd" group-title="🇻🇳 | HTVC" tvg-logo="https://i.imgur.com/1JVgSYI.png",HTVC Du lịch & Cuộc sống
-https://freem3u.xyz/api/live/play.m3u8?vid=133
+
 #EXTINF:0 tvg-id="htvcgiadinhhd" group-title="🇻🇳 | HTVC" tvg-logo="https://i.imgur.com/KxnuFqt.png",HTVC Gia Đình
-https://freem3u.xyz/api/live/play.m3u8?vid=11
+
 #EXTINF:0 tvg-id="htvcphimhd" group-title="🇻🇳 | HTVC" tvg-logo="https://i.imgur.com/1tPNJjK.png",HTVC Phim
-https://freem3u.xyz/api/live/play.m3u8?vid=15
+
 #EXTINF:0 tvg-id="htvcphunuhd" group-title="🇻🇳 | HTVC" tvg-logo="https://i.imgur.com/VeqXULn.png",HTVC Phụ Nữ
-https://freem3u.xyz/api/live/play.m3u8?vid=12
+
 #EXTINF:0 tvg-id="htvcthuanviet" group-title="🇻🇳 | HTVC" tvg-logo="https://i.imgur.com/1jLlKIG.png",HTVC Thuần Việt
-https://freem3u.xyz/api/live/play.m3u8?vid=13
+
 #EXTINF:0 tvg-id="htvcplushd" group-title="🇻🇳 | HTVC" tvg-logo="https://i.imgur.com/VOJgejA.png",HTVC+
-https://freem3u.xyz/api/live/play.m3u8?vid=132
+
 #-------------------🇻🇳 | Địa phương-------------------#
 #EXTINF:-1 tvg-id="angiang1" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/QE2DMks.png",ATV1 | Báo và Phát thanh – Truyền hình An Giang
-https://freem3u.xyz/api/live/play.m3u8?vid=66
+
 #EXTINF:-1 tvg-id="angiang2" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/N6UodQV.png",ATV2 | Báo và Phát thanh – Truyền hình An Giang
-https://freem3u.xyz/api/live/play.m3u8?vid=35
+
 #EXTINF:-1 tvg-id="angiang3" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/6Q6YcRi.png",ATV3 | Báo và Phát thanh – Truyền hình An Giang
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 #EXTVLCOPT:http-user-referer=https://angiangtv.vn/
 https://tv.angiangtv.vn/live/kgtv1/kgtv1.m3u8
 #EXTINF:-1 tvg-id="hatinh" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/6HRW9hi.png",BHTTV | Báo và Phát thanh – Truyền hình Hà Tĩnh
-https://freem3u.xyz/api/live/play.m3u8?vid=58
+
 #EXTINF:-1 tvg-id="bacninh" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/XEoAV5l.png",BTV | Báo và Phát thanh – Truyền hình Bắc Ninh
-https://freem3u.xyz/api/live/play.m3u8?vid=39
+
 #EXTINF:-1 tvg-id="cantho1" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/cbgHHku.png",CầnThơ1 | Báo và Phát thanh – Truyền hình TP. Cần Thơ
-http://freem3u.xyz/api/live/play.m3u8?vid=47
+
 #EXTINF:-1 tvg-id="cantho2" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/0xj6umb.png",CầnThơ2 | Báo và Phát thanh – Truyền hình TP. Cần Thơ
-http://freem3u.xyz/api/live/play.m3u8?vid=61
+
 #EXTINF:-1 tvg-id="cantho3" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/fPvgtgV.png",CầnThơ3 | Báo và Phát thanh – Truyền hình TP. Cần Thơ
-http://freem3u.xyz/api/live/play.m3u8?vid=84
+
 #EXTINF:-1 tvg-id="caobang" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/4wCcomC.png",CRTV | Báo và Phát thanh – Truyền hình Cao Bằng
-https://freem3u.xyz/api/live/play.m3u8?vid=48
+
 #EXTINF:-1 tvg-id="camau" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/ZKV1ok2.png",CTV | Báo và Phát thanh – Truyền hình Cà Mau
-https://freem3u.xyz/api/live/play.m3u8?vid=46
+
 #EXTINF:-1 tvg-id="dongnai1" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/GgwBihn.png",ĐNNRTV1 | Báo và Phát thanh – Truyền hình Đồng Nai
-https://freem3u.xyz/api/live/play.m3u8?vid=53
+
 #EXTINF:-1 tvg-id="dongnai2" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/Gh2tbU2.png",ĐNNRTV2 | Báo và Phát thanh – Truyền hình Đồng Nai 
-https://freem3u.xyz/api/live/play.m3u8?vid=255
+
 #EXTINF:-1 tvg-id="danang1" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/LZvET9b.png",DNRT1 | Báo và Phát thanh – Truyền hình Đà Nẵng
-https://freem3u.xyz/api/live/play.m3u8?vid=49
+
 #EXTINF:-1 tvg-id="danang2" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/5JBOf1G.png",DNRT2 | Báo và Phát thanh – Truyền hình Đà Nẵng
-https://freem3u.xyz/api/live/play.m3u8?vid=80
+
 #EXTINF:-1 tvg-id="daklak" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/P1WNwxi.png",DRT | Báo và Phát thanh – Truyền hình Đắk Lắk
 https://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/chunklist.m3u8
 #EXTINF:-1 tvg-id="dienbien" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/hMDRDxN.png",ĐTV | Báo và Phát thanh – Truyền hình Điện Biên
-https://freem3u.xyz/api/live/play.m3u8?vid=52
+
 #EXTINF:-1 tvg-id="gialai" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/ULxoakW.png",GTV | Báo và Phát thanh – Truyền hình Gia Lai
-https://freem3u.xyz/api/live/play.m3u8?vid=55
+
 #EXTINF:-1 tvg-id="hitv" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/HAso86q.png",HanoiTV – HiTV | Báo và Phát thanh – Truyền hình Hà Nội
-https://freem3u.xyz/api/live/play.m3u8?vid=32
+
 #EXTINF:-1 tvg-id="youtv" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/js9Y2v3.png",HanoiTV – YouTV | Báo và Phát thanh – Truyền hình Hà Nội
-https://freem3u.xyz/api/live/play.m3u8?vid=31
+
 #EXTINF:-1 tvg-id="hanoi1" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/1ZscmEO.png",HanoiTV1 | Báo và Phát thanh – Truyền hình Hà Nội
-https://freem3u.xyz/api/live/play.m3u8?vid=33
+
 #EXTINF:-1 tvg-id="hanoi2" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/r8ri4dS.png",HanoiTV2 | Báo và Phát thanh – Truyền hình Hà Nội
-https://freem3u.xyz/api/live/play.m3u8?vid=34
+
 #EXTINF:-1 tvg-id="hue" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/t9YVka2.png",HueTV | Báo và Phát thanh – Truyền hình Huế
 https://live.huetv.com.vn/TRT-Online/chunklist.m3u8
 #EXTINF:-1 tvg-id="hungyen" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/JAglyuT.png",HYTV | Báo và Phát thanh – Truyền hình Hưng Yên
-https://freem3u.xyz/api/live/play.m3u8?vid=64
+
 #EXTINF:-1 tvg-id="khanhhoa" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/oFhQCbc.png",KTV | Báo và Phát thanh – Truyền hình Khánh Hòa
-https://freem3u.xyz/api/live/play.m3u8?vid=65
+
 #EXTINF:-1 tvg-id="khanhhoa1" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/D2qNF42.png",KTV1 | Báo và Phát thanh – Truyền hình Khánh Hòa
-https://freem3u.xyz/api/live/play.m3u8?vid=76
+
 #EXTINF:-1 tvg-id="langson" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/yxz02UD.png",LSTV | Báo và Phát thanh – Truyền hình Lạng Sơn
 https://stream.langsontv.vn/live/285c78da0c246524c90917842f8de03bd21/chunklist.m3u8
 #EXTINF:-1 tvg-id="laichau" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/n02cvKQ.png",LTV | Báo và Phát thanh – Truyền hình Lai Châu
-https://freem3u.xyz/api/live/play.m3u8?vid=68
+
 #EXTINF:-1 tvg-id="lamdong1" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/ttXb7ya.png",LTV1 | Báo và Phát thanh – Truyền hình Lâm Đồng 
-https://freem3u.xyz/api/live/play.m3u8?vid=69
+
 #EXTINF:-1 tvg-id="lamdong2" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/u1yEOU7.png",LTV2 | Báo và Phát thanh – Truyền hình Lâm Đồng
-https://freem3u.xyz/api/live/play.m3u8?vid=45
+
 #EXTINF:-1 tvg-id="" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/7dk1cVE.png",LTV (BTV6 – Shopping 24H) | Báo và Phát thanh – Truyền hình Lâm Đồng
-https://freem3u.xyz/api/live/play.m3u8?vid=9838
+
 #EXTINF:-1 tvg-id="ninhbinh" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/pL4NqYO.png",NBTV | Báo và Phát thanh – Truyền hình Ninh Bình
 https://live.mediatech.vn/live/28597f8fd7ea5064d0f84ab00b3699dfd86/playlist.m3u8
 #EXTINF:-1 tvg-id="nghean" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/ot9s7MA.png",NaTV | Báo và Phát thanh – Truyền hình Nghệ An
-https://freem3u.xyz/api/live/play.m3u8?vid=74
+
 #EXTINF:-1 tvg-id="phutho" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/LXuRwJY.png",PTV | Báo và Phát thanh – Truyền hình Phú Thọ
-https://freem3u.xyz/api/live/play.m3u8?vid=77
+
 #EXTINF:-1 tvg-id="quangngai" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/gFCWw03.png",QNgTV1 | Báo và Phát thanh – Truyền hình Quảng Ngãi
 http://live.mediatech.vn/live/285aaa79b4b265a457d81bb72bc32e2c114/chunklist.m3u8
 #EXTINF:-1 tvg-id="quangngai2" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/qRRP87p.png",QNgTV2 | Báo và Phát thanh – Truyền hình Quảng Ngãi
 https://ott3.nethubtv.vn/live/bentretv/chunklist_2.m3u8
 #EXTINF:-1 tvg-id="quangtri" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/DmYizk1.png",QTTV | Báo và Phát thanh – Truyền hình Quảng Trị
-http://freem3u.xyz/api/live/play.m3u8?vid=83
+
 #EXTINF:-1 tvg-id="quangninh1" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/KVia0uU.png",QTV1 | Báo và Phát thanh – Truyền hình Quảng Ninh 
 https://cdn.baoquangninh.vn/live/285f5e4256ea38d48eebdc6175909c847fe/playlist.m3u8
 #EXTINF:-1 tvg-id="quangninh3" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/ci6kzgL.png",QTV3 | Báo và Phát thanh – Truyền hình Quảng Ninh
@@ -482,9 +498,9 @@ https://cdn.sonlatv.vn/live/28595222e707a364251b8724717894baa46/chunklist.m3u8
 #EXTINF:-1 tvg-id="tayninh1" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/gsypcku.png",TayNinhTV | Báo và Phát thanh – Truyền hình Tây Ninh
 https://live.mediatech.vn/live/2851dc2c9af68834814a89e61db0faee561/chunklist.m3u8
 #EXTINF:-1 tvg-id="dongthap1" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/TqAz7ET.png",THĐT1 | Báo và Phát thanh – Truyền hình Đồng Tháp
-https://freem3u.xyz/api/live/play.m3u8?vid=54
+https://618b88f69e53b.streamlock.net/THDT/thdttv/playlist.m3u8
 #EXTINF:-1 tvg-id="dongthap2" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/PfETBEp.png",THĐT2 – Miền Tây | Báo và Phát thanh – Truyền hình Đồng Tháp
-https://freem3u.xyz/api/live/play.m3u8?vid=90
+https://618b88f69e53b.streamlock.net/THDT2/thdttv2/playlist.m3u8
 #EXTINF:-1 tvg-id="laocai" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/ldwQU4L.png",THLC | Báo và Phát thanh – Truyền hình Lào Cai
 https://live.baolaocai.vn/channel2/stream.m3u8
 #EXTINF:-1 tvg-id="haiphong" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/iq9JLb9.png",THP | Báo và Phát thanh – Truyền hình Hải Phòng
@@ -492,19 +508,19 @@ https://cdn.thhp.vn/live/285a4c99665fdf84e94956c66bc7dc7eb5d/chunklist.m3u8
 #EXTINF:-1 tvg-id="haiphong3" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/zDvdzQg.png",THP3 | Báo và Phát thanh – Truyền hình Hải Phòng
 https://cdn.thhp.vn/live/28548ca35823d41426d8b3da7ed82bdab13/chunklist.m3u8
 #EXTINF:-1 tvg-id="vinhlong1hd" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/p90ACqd.png",THVL1 | Báo và Phát thanh – Truyền hình Vĩnh Long
-https://freem3u.xyz/api/live/play.m3u8?vid=25
+
 #EXTINF:-1 tvg-id="vinhlong2hd" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/gE9cfDW.png",THVL2 | Báo và Phát thanh – Truyền hình Vĩnh Long
-https://freem3u.xyz/api/live/play.m3u8?vid=26
+
 #EXTINF:-1 tvg-id="vinhlong3hd" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/dySxJGG.png",THVL3 | Báo và Phát thanh – Truyền hình Vĩnh Long
-https://freem3u.xyz/api/live/play.m3u8?vid=219
+
 #EXTINF:-1 tvg-id="vinhlong4hd" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/i7tzrVl.png",THVL4 | Báo và Phát thanh – Truyền hình Vĩnh Long
-https://freem3u.xyz/api/live/play.m3u8?vid=220
+
 #EXTINF:-1 tvg-id="vinhlong5hd" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/6OUCVCh.png",THVL5 | Báo và Phát thanh – Truyền hình Vĩnh Long
-https://freem3u.xyz/api/live/play.m3u8?vid=91
+
 #EXTINF:-1 tvg-id="thainguyen" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/ijUMC9z.png",TN | Báo và Phát thanh – Truyền hình Thái Nguyên
 https://streaming.thainguyentv.vn/hls/livestream.m3u8
 #EXTINF:-1 tvg-id="thanhhoa" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/UwTCbZ5.png",TTV | Báo và Phát thanh – Truyền hình Thanh Hóa
-https://freem3u.xyz/api/live/play.m3u8?vid=89
+
 #EXTINF:-1 tvg-id="tuyenquang" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/DHKJNu8.png",TTV | Báo và Phát thanh – Truyền hình Tuyên Quang
 https://live.mediatech.vn/live/2858e0e3ef3174443ae90f26ba4a8f0643f/chunklist.m3u8
 #-------------------🌏 | Quốc Tế-------------------#
