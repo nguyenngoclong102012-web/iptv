@@ -32,15 +32,15 @@ https://play.vovgiaothong.vn/live/duyenhai2/playlist.m3u8
 https://audio-lss.vov.vn/live/sonata.m3u8
 #-------------------📻 🇻🇳 | VOH-------------------#
 #EXTINF:-1 tvg-id="voh610" group-title="📻 🇻🇳 | VOH" radio=true tvg-logo="https://i.imgur.com/jWyncBf.png",VOH AM 610KHz
-https://freem3u.xyz/api/live/play.m3u8?vid=10036
+
 #EXTINF:-1 tvg-id="voh877" group-title="📻 🇻🇳 | VOH" radio=true tvg-logo="https://i.imgur.com/yXR5gNU.png",VOH FM 87.7MHz
-https://freem3u.xyz/api/live/play.m3u8?vid=10038
+
 #EXTINF:-1 tvg-id="voh925" group-title="📻 🇻🇳 | VOH" radio=true tvg-logo="https://i.imgur.com/53eDsmN.png",VOH–m (FM 92 – 92.5MHz)
-https://freem3u.xyz/api/live/play.m3u8?vid=10040
+
 #EXTINF:-1 tvg-id="voh956" group-title="📻 🇻🇳 | VOH" radio=true tvg-logo="https://i.imgur.com/ko8XKFO.png",VOH FM 95.6MHz
-https://freem3u.xyz/api/live/play.m3u8?vid=10039
+
 #EXTINF:-1 tvg-id="voh999" group-title="📻 🇻🇳 | VOH" radio=true tvg-logo="https://i.imgur.com/zk7p2CC.png",VOH FM 99.9MHz
-https://freem3u.xyz/api/live/play.m3u8?vid=10037
+
 #-------------------📻 🇻🇳 | Địa phương-------------------#
 #EXTINF:-1 tvg-id="angiangradio" group-title="📻 🇻🇳 | Địa phương" radio=true tvg-logo="https://i.imgur.com/kuMugTq.png",ATV Radio | Báo và Phát thanh – Truyền hình An Giang (FM 93.1 – 99.4MHz)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
