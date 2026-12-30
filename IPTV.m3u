@@ -592,9 +592,9 @@ https://vmttv.dpdns.org/tv360/?id=hitv
 #EXTINF:-1 tvg-id="youtv" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/e5ivr4n.png",HanoiTV – YouTV | Báo và Phát thanh – Truyền hình Hà Nội
 https://vmttv.dpdns.org/tv360/?id=youtv
 #EXTINF:-1 tvg-id="hanoi1" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/1ZscmEO.png",HanoiTV1 | Báo và Phát thanh – Truyền hình Hà Nội
-https://vmttv.dpdns.org/tv360/?id=ha-noi-1
+https://tv.vietanhtv.top/vieon/vieon.php?id=ha-noi-1
 #EXTINF:-1 tvg-id="hanoi2" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/r8ri4dS.png",HanoiTV2 | Báo và Phát thanh – Truyền hình Hà Nội
-https://vmttv.dpdns.org/tv360/?id=ha-noi-2
+https://tv.vietanhtv.top/vieon/vieon.php?id=ha-noi-2-2021
 #EXTINF:-1 tvg-id="hue" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/t9YVka2.png",HueTV | Báo và Phát thanh – Truyền hình Huế
 https://live.huetv.com.vn/TRT-Online/chunklist.m3u8
 #EXTINF:-1 tvg-id="hungyen" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/JAglyuT.png",HYTV | Báo và Phát thanh – Truyền hình Hưng Yên
@@ -608,9 +608,9 @@ https://stream.langsontv.vn/live/285c78da0c246524c90917842f8de03bd21/chunklist.m
 #EXTINF:-1 tvg-id="laichau" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/n02cvKQ.png",LTV | Báo và Phát thanh – Truyền hình Lai Châu
 https://vmttv.dpdns.org/tv360/?id=lai-chau
 #EXTINF:-1 tvg-id="lamdong1" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/ttXb7ya.png",LTV1 | Báo và Phát thanh – Truyền hình Lâm Đồng 
-https://vmttv.dpdns.org/tv360/?id=lam-dong-1
+https://tv.vietanhtv.top/vieon/vieon.php?id=lam-dong
 #EXTINF:-1 tvg-id="lamdong2" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/u1yEOU7.png",LTV2 | Báo và Phát thanh – Truyền hình Lâm Đồng
-https://vmttv.dpdns.org/tv360/?id=lam-dong-2
+https://tv.vietanhtv.top/vieon/vieon.php?id=binh-thuan-1
 #EXTINF:-1 tvg-id="" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/7dk1cVE.png",LTV (BTV6 – Shopping 24H) | Báo và Phát thanh – Truyền hình Lâm Đồng
 https://vmttv.dpdns.org/tv360/?id=btv6
 #EXTINF:-1 tvg-id="ninhbinh" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/pL4NqYO.png",NBTV | Báo và Phát thanh – Truyền hình Ninh Bình
@@ -618,7 +618,7 @@ https://live.mediatech.vn/live/28597f8fd7ea5064d0f84ab00b3699dfd86/playlist.m3u8
 #EXTINF:-1 tvg-id="nghean" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/ot9s7MA.png",NaTV | Báo và Phát thanh – Truyền hình Nghệ An
 https://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/chunklist.m3u8
 #EXTINF:-1 tvg-id="phutho" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/LXuRwJY.png",PTV | Báo và Phát thanh – Truyền hình Phú Thọ
-https://vmttv.dpdns.org/tv360/?id=phu-tho
+https://tv.vietanhtv.top/vieon/vieon.php?id=phu-tho
 #EXTINF:-1 tvg-id="quangngai" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/gFCWw03.png",QNgTV1 | Báo và Phát thanh – Truyền hình Quảng Ngãi
 http://live.mediatech.vn/live/285aaa79b4b265a457d81bb72bc32e2c114/chunklist.m3u8
 #EXTINF:-1 tvg-id="quangngai2" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/qRRP87p.png",QNgTV2 | Báo và Phát thanh – Truyền hình Quảng Ngãi
@@ -644,19 +644,19 @@ https://cdn.thhp.vn/live/285a4c99665fdf84e94956c66bc7dc7eb5d/chunklist.m3u8
 #EXTINF:-1 tvg-id="haiphong3" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/zDvdzQg.png",THP3 | Báo và Phát thanh – Truyền hình Hải Phòng
 https://cdn.thhp.vn/live/28548ca35823d41426d8b3da7ed82bdab13/chunklist.m3u8
 #EXTINF:-1 tvg-id="vinhlong1hd" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/p90ACqd.png",THVL1 | Báo và Phát thanh – Truyền hình Vĩnh Long
-https://vmttv.dpdns.org/tv360/?id=vinh-long-1
+https://tv.vietanhtv.top/vieon/vieon.php?id=thvl1-hd
 #EXTINF:-1 tvg-id="vinhlong2hd" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/gE9cfDW.png",THVL2 | Báo và Phát thanh – Truyền hình Vĩnh Long
-https://vmttv.dpdns.org/tv360/?id=vinh-long-2
+https://tv.vietanhtv.top/vieon/vieon.php?id=thvl2-hd
 #EXTINF:-1 tvg-id="vinhlong3hd" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/dySxJGG.png",THVL3 | Báo và Phát thanh – Truyền hình Vĩnh Long
-https://vmttv.dpdns.org/tv360/?id=vinh-long-3
+https://tv.vietanhtv.top/vieon/vieon.php?id=thvl3-hd
 #EXTINF:-1 tvg-id="vinhlong4hd" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/i7tzrVl.png",THVL4 | Báo và Phát thanh – Truyền hình Vĩnh Long (Ngừng phát sóng từ ngày 1/1/2027)
-https://vmttv.dpdns.org/tv360/?id=vinh-long-4
+https://tv.vietanhtv.top/vieon/vieon.php?id=thvl4-hd
 #EXTINF:-1 tvg-id="vinhlong5hd" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/6OUCVCh.png",THVL5 | Báo và Phát thanh – Truyền hình Vĩnh Long
-https://vmttv.dpdns.org/tv360/?id=vinh-long-5
+https://tv.vietanhtv.top/vieon/vieon.php?id=tra-vinh-1
 #EXTINF:-1 tvg-id="thainguyen" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/ijUMC9z.png",TN | Báo và Phát thanh – Truyền hình Thái Nguyên
 https://streaming.thainguyentv.vn/hls/livestream.m3u8
 #EXTINF:-1 tvg-id="thanhhoa" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/UwTCbZ5.png",TTV | Báo và Phát thanh – Truyền hình Thanh Hóa
-https://vmttv.dpdns.org/tv360/?id=thanh-hoa
+https://tv.vietanhtv.top/vieon/vieon.php?id=thanh-hoa-48
 #EXTINF:-1 tvg-id="tuyenquang" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/DHKJNu8.png",TTV | Báo và Phát thanh – Truyền hình Tuyên Quang
 https://live.mediatech.vn/live/2858e0e3ef3174443ae90f26ba4a8f0643f/chunklist.m3u8
 #-------------------🌏 | Quốc Tế-------------------#
