@@ -546,9 +546,9 @@ https://stream.langsontv.vn/live/285c78da0c246524c90917842f8de03bd21/chunklist.m
 #EXTINF:-1 tvg-id="laichau" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/n02cvKQ.png",LTV | Báo và Phát thanh – Truyền hình Lai Châu
 http://luuchieu.truyenhinhso.vn/media/live/AF157BFA0E9FE004C61AD76E/index.m3u8
 #EXTINF:-1 tvg-id="lamdong1" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/ttXb7ya.png",LTV1 | Báo và Phát thanh – Truyền hình Lâm Đồng 
-http://luuchieu.truyenhinhso.vn/media/live/60142775E3B8083AB9D76E29/index.m3u8
+https://liveh12.vtvprime.vn/hls/LTV1/04.m3u8
 #EXTINF:-1 tvg-id="lamdong2" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/u1yEOU7.png",LTV2 | Báo và Phát thanh – Truyền hình Lâm Đồng
-http://luuchieu.truyenhinhso.vn/media/live/5609ACBAE41E5281B3F67282/index.m3u8
+https://liveh34.vtvprime.vn/hls/LAMDONG/03.m3u8
 #EXTINF:-1 tvg-id="" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/7dk1cVE.png",LTV (BTV6 – Shopping 24H) | Báo và Phát thanh – Truyền hình Lâm Đồng
 https://vmttv.dpdns.org/tv360/?id=btv6
 #EXTINF:-1 tvg-id="ninhbinh" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/pL4NqYO.png",NBTV | Báo và Phát thanh – Truyền hình Ninh Bình
