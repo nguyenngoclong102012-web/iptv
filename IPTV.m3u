@@ -28,7 +28,7 @@ https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv9__vtv1080p-h264/index.
 https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv10__vtv1080p-h264/index.m3u8
 #-------------------🇻🇳 | Thiết yếu-------------------#
 #EXTINF:-1 tvg-id="antvhd" group-title="🇻🇳 | Thiết yếu" tvg-logo="https://i.imgur.com/eGkFbAh.png",ANTV | Truyền hình Công an Nhân dân
-https://1011154949.vnns.net/CDN-FPT/ANTV-SD-ABR/HTV-ABR/ANTV-SD-720p/chunks.m3u8
+https://liveh12.vtvprime.vn/hls/ANNINHTV/04.m3u8
 #EXTINF:-1 tvg-id="qpvnhd" group-title="🇻🇳 | Thiết yếu" tvg-logo="https://i.imgur.com/UIGZw0y.png",QPVN | Truyền hình Quốc phòng Việt Nam
 https://1011154949.vnns.net/CDN-FPT/QPTV-SD-ABR/HTV-ABR/QPTV-SD-720p/chunks.m3u8
 #-------------------🔴 | TV360 - Sự kiện trực tiếp-------------------#
