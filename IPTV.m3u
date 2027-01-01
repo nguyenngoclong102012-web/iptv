@@ -477,7 +477,7 @@ https://cdn.canthotv.vn/CT2/ngrp:cantho2_all/playlist.m3u8
 #EXTINF:-1 tvg-id="cantho3" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/fPvgtgV.png",CầnThơ3 | Báo và Phát thanh – Truyền hình TP. Cần Thơ
 https://cdn.canthotv.vn/CT3/ngrp:cantho3_all/playlist.m3u8
 #EXTINF:-1 tvg-id="caobang" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/4wCcomC.png",CRTV | Báo và Phát thanh – Truyền hình Cao Bằng
-http://luuchieu.truyenhinhso.vn/media/live/FEC4E26FBD78CE924E91BC03/index.m3u8
+
 #EXTINF:-1 tvg-id="camau" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/ZKV1ok2.png",CTV | Báo và Phát thanh – Truyền hình Cà Mau
 https://tv.ctvcamau.vn/live/tv/tv.m3u8
 #EXTINF:-1 tvg-id="dongnai1" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/GgwBihn.png",ĐNNRTV1 | Báo và Phát thanh – Truyền hình Đồng Nai
