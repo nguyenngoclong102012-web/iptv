@@ -495,9 +495,9 @@ https://live.mediatech.vn/live/2855dfeccb7f49a41a2b0441b3bfeda413c/playlist.m3u8
 #EXTINF:-1 tvg-id="gialai" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/ULxoakW.png",GTV | Báo và Phát thanh – Truyền hình Gia Lai
 https://tv.gialaitv.vn/tv.m3u8
 #EXTINF:-1 tvg-id="hitv" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/ed7sn5W.png",HanoiTV – HiTV | Báo và Phát thanh – Truyền hình Hà Nội
-https://vmttv.dpdns.org/tv360/?id=hitv
+
 #EXTINF:-1 tvg-id="youtv" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/e5ivr4n.png",HanoiTV – YouTV | Báo và Phát thanh – Truyền hình Hà Nội
-https://vmttv.dpdns.org/tv360/?id=youtv
+
 #EXTINF:-1 tvg-id="hanoi1" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/1ZscmEO.png",HanoiTV1 | Báo và Phát thanh – Truyền hình Hà Nội
 http://luuchieu.truyenhinhso.vn/media/live/D8F673B9DBBAECC4D440A0B4/index.m3u8
 #EXTINF:-1 tvg-id="hanoi2" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/r8ri4dS.png",HanoiTV2 | Báo và Phát thanh – Truyền hình Hà Nội
@@ -519,7 +519,7 @@ https://liveh12.vtvprime.vn/hls/LTV1/04.m3u8
 #EXTINF:-1 tvg-id="lamdong2" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/u1yEOU7.png",LTV2 | Báo và Phát thanh – Truyền hình Lâm Đồng
 https://liveh34.vtvprime.vn/hls/LAMDONG/03.m3u8
 #EXTINF:-1 tvg-id="" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/7dk1cVE.png",LTV (BTV6 – Shopping 24H) | Báo và Phát thanh – Truyền hình Lâm Đồng
-https://vmttv.dpdns.org/tv360/?id=btv6
+
 #EXTINF:-1 tvg-id="ninhbinh" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/pL4NqYO.png",NBTV | Báo và Phát thanh – Truyền hình Ninh Bình
 https://live.mediatech.vn/live/28597f8fd7ea5064d0f84ab00b3699dfd86/playlist.m3u8
 #EXTINF:-1 tvg-id="nghean" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/ot9s7MA.png",NaTV | Báo và Phát thanh – Truyền hình Nghệ An
@@ -716,7 +716,7 @@ https://livemsk.vtvprime.vn/live_dzones/ftv.smil/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_key=a362f6885b1041f2b2e8282782e19e16:9e7f26762856474396e11bd3cfe4a778
 https://livebytsct.vtvprime.vn/mean/FRANCE24/manifest.mpd
 #EXTINF:-1 tvg-id="" group-title="🌏 | Quốc Tế" tvg-logo="https://i.imgur.com/u8N6uoj.png",France 24 Français
-https://vmttv.dpdns.org/tv360/?id=france-24-sd
+
 #EXTINF:-1 tvg-id="hbohd" group-title="🌏 | Quốc Tế" tvg-logo="https://i.imgur.com/SfZh6GU.png",HBO
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
