@@ -541,7 +541,7 @@ https://tructuyen.baoquangtri.vn:5443/LiveApp/streams/20VcR6dL2B9Krwob1348695669
 https://cdn.baoquangninh.vn/live/285f5e4256ea38d48eebdc6175909c847fe/playlist.m3u8
 #EXTINF:-1 tvg-id="quangninh3" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/ci6kzgL.png",QTV3 | Báo và Phát thanh – Truyền hình Quảng Ninh
 https://live.baoquangninh.vn/qtvlive/tv3live.m3u8
-#EXTINF:-1 tvg-id="sonla" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/xjkm6Zg.png",STV – SNews | Báo và Phát thanh – Truyền hình Sơn La
+#EXTINF:-1 tvg-id="sonla" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/xjkm6Zg.png",SNews | Báo và Phát thanh – Truyền hình Sơn La
 https://cdn.sonlatv.vn/live/28595222e707a364251b8724717894baa46/chunklist.m3u8
 #EXTINF:-1 tvg-id="tayninh1" group-title="🇻🇳 | Địa phương" tvg-logo="https://i.imgur.com/gsypcku.png",TayNinhTV | Báo và Phát thanh – Truyền hình Tây Ninh
 https://live.mediatech.vn/live/2851dc2c9af68834814a89e61db0faee561/chunklist.m3u8
