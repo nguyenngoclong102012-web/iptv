@@ -24,7 +24,7 @@ https://audio-lss.vov.vn/live/vov24_7.m3u8
 https://play.vovgiaothong.vn/live/gthn3/playlist.m3u8
 #EXTINF:-1 tvg-id="vovgthcm" group-title="📻 🇻🇳 | VOV" radio=true tvg-logo="https://i.imgur.com/A5D6fub.png",VOV Giao thông TP. Hồ Chí Minh
 https://play.vovgiaothong.vn/live/gthcm3/playlist.m3u8
-#EXTINF:-1 tvg-id="vovgtmekong" group-title="📻 🇻🇳 | VOV" radio=true tvg-logo="https://i.imgur.com/9bQvnpA.png",VOV Giao thông Mekong
+#EXTINF:-1 tvg-id="vovgtmekong" group-title="📻 🇻🇳 | VOV" radio=true tvg-logo="https://i.imgur.com/xXKxjTE.png",VOV Giao thông Mekong
 https://play.vovgiaothong.vn/live/mekong3/playlist.m3u8
 #EXTINF:-1 tvg-id="vovgtduyenhai" group-title="📻 🇻🇳 | VOV" radio=true tvg-logo="https://i.imgur.com/1S4zCVA.png",VOV Giao thông Duyên Hải
 https://play.vovgiaothong.vn/live/duyenhai2/playlist.m3u8
